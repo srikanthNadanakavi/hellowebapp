@@ -1,0 +1,7 @@
+C:\MyProject\AI-200\HelloWebApp\artifacts\publish\HelloWebApp.exe
+C:\MyProject\AI-200\HelloWebApp\artifacts\publish\appsettings.Development.json
+C:\MyProject\AI-200\HelloWebApp\artifacts\publish\appsettings.json
+C:\MyProject\AI-200\HelloWebApp\artifacts\publish\HelloWebApp.dll
+C:\MyProject\AI-200\HelloWebApp\artifacts\publish\HelloWebApp.deps.json
+C:\MyProject\AI-200\HelloWebApp\artifacts\publish\HelloWebApp.runtimeconfig.json
+C:\MyProject\AI-200\HelloWebApp\artifacts\publish\HelloWebApp.pdb

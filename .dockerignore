@@ -1,0 +1,13 @@
+**/.git
+**/.vs
+**/.vscode
+**/bin
+**/obj
+**/out
+**/TestResults
+**/*.user
+**/*.suo
+**/*.cache
+**/node_modules
+.env
+.env.*
